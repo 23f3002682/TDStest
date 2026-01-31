@@ -1,0 +1,16 @@
+name: My First Action  # Name shown in GitHub Actions tab
+
+on:
+  push:                # Triggers when you push code
+    branches: [ main ] # Or 'master' if your default branch is that
+  workflow_dispatch:    # Lets you trigger manually from GitHub UI
+
+jobs:
+  hello-job:           # A "job" is like a mini-task group
+    runs-on: ubuntu-latest  # Free virtual machine (Linux) provided by GitHub
+    steps:
+      - name: Checkout code
+        uses: actions/checkout@v4  # Grabs your repo files
+
+      - name: 23f3002682@ds.study.iitm.ac.in  # REQUIRED: Your email in the name!
+        run: echo "Hello from my custom step! This is the most recent action."  # Simple command
